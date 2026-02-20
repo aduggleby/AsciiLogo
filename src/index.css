@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --bg: #f3f4f0;
+  --ink: #131722;
+  --muted: #4f5969;
+  --accent: #007a5f;
+  --accent-soft: rgba(0, 122, 95, 0.2);
+
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Syne', 'Avenir Next', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 5% 10%, rgba(255, 255, 255, 0.8), transparent 40%),
+    radial-gradient(circle at 90% 5%, rgba(0, 122, 95, 0.16), transparent 35%),
+    radial-gradient(circle at 95% 90%, rgba(255, 209, 102, 0.2), transparent 36%),
+    var(--bg);
+  color: var(--ink);
+}
+
+.ascii-panel {
+  font-family: 'IBM Plex Mono', 'Fira Code', monospace;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(19, 23, 34, 0.2);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
